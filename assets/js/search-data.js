@@ -44,7 +44,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "post-notes-from-acm-ccs-2026-agentic-ai-security-moves-outside-the-model",
+        },{id: "post-reading-39-determined-39-could-we-give-ai-hormones",
+        
+          title: "Reading &#39;Determined&#39;: Could We Give AI Hormones?",
+        
+        description: "Notebook thoughts from reading Robert Sapolsky&#39;s Determined. The book&#39;s picture of determinism and unpredictability looks oddly like today&#39;s AI models, which led to a small thought experiment about adding hormone-like factors to the step where a model selects its answer.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/determined-hormones-for-ai/";
+          
+        },
+      },{id: "post-notes-from-acm-ccs-2026-agentic-ai-security-moves-outside-the-model",
         
           title: "Notes from ACM CCS 2026: Agentic AI Security Moves Outside the Model",
         
@@ -290,6 +301,11 @@ ninja.data = [{
           description: "헤이그에서 열리는 ACM CCS 2026에 참석하며 적어 둔 단상입니다. 에이전틱 AI 보안의 무게가 모델 내부 방어에서 시스템 수준의 결정론적 통제로 옮겨 가는 흐름과, 학회 현장에서 본 몇 가지 풍경을 정리했습니다.",
           section: "Ko",handler: () => {
               window.location.href = "/blog/ko/ccs-2026-notes/";
+            },},{id: "ko-39-determined-39-를-읽다가-인공지능에도-호르몬을-넣을-수-있을까",
+          title: '&amp;#39;Determined&amp;#39;를 읽다가: 인공지능에도 호르몬을 넣을 수 있을까',
+          description: "로버트 새폴스키의 &#39;Determined&#39;를 읽으며 노트에 적어 둔 생각입니다. 책이 말하는 결정론과 불확실성이 묘하게 지금의 인공지능과 닮아 있어서, 모델이 답을 &#39;선택&#39;하는 과정에 호르몬 같은 요인을 넣어 보면 어떨까 하는 상상을 해 보았습니다.",
+          section: "Ko",handler: () => {
+              window.location.href = "/blog/ko/determined-hormones-for-ai/";
             },},{id: "news-posted-a-new-update-on-linkedin",
           title: 'Posted a new update on LinkedIn.',
           description: "",
