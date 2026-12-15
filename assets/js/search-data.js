@@ -44,7 +44,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "post-reading-39-determined-39-could-we-give-ai-hormones",
+        },{id: "post-how-far-can-we-trust-vibe-coding",
+        
+          title: "How Far Can We Trust Vibe Coding?",
+        
+        description: "AI now opens pull requests larger than a person can read, and many of us merge them anyway. Some thoughts on trusting code nobody reviewed, and on formal verification, an old research topic that is being mentioned again.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/vibe-coding-trust/";
+          
+        },
+      },{id: "post-reading-39-determined-39-could-we-give-ai-hormones",
         
           title: "Reading &#39;Determined&#39;: Could We Give AI Hormones?",
         
@@ -306,6 +317,11 @@ ninja.data = [{
           description: "로버트 새폴스키의 &#39;Determined&#39;를 읽으며 노트에 적어 둔 생각입니다. 책이 말하는 결정론과 불확실성이 묘하게 지금의 인공지능과 닮아 있어서, 모델이 답을 &#39;선택&#39;하는 과정에 호르몬 같은 요인을 넣어 보면 어떨까 하는 상상을 해 보았습니다.",
           section: "Ko",handler: () => {
               window.location.href = "/blog/ko/determined-hormones-for-ai/";
+            },},{id: "ko-바이브-코딩은-얼마나-믿을-수-있을까",
+          title: '바이브 코딩은 얼마나 믿을 수 있을까?',
+          description: "인공지능이 만든 큰 PR을 사람이 다 읽지 못하고 merge 하게 되는 요즘, 검토되지 않은 코드를 어떻게 믿을 수 있을지에 대한 생각과 다시 언급되기 시작한 Formal Verification 이야기를 적어 보았습니다.",
+          section: "Ko",handler: () => {
+              window.location.href = "/blog/ko/vibe-coding-trust/";
             },},{id: "news-posted-a-new-update-on-linkedin",
           title: 'Posted a new update on LinkedIn.',
           description: "",
