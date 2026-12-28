@@ -44,7 +44,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "post-how-far-can-we-trust-vibe-coding",
+        },{id: "post-how-much-does-the-folder-tell-you-about-a-document",
+        
+          title: "How Much Does the Folder Tell You About a Document?",
+        
+        description: "I classify my work documents with local models, and wondered how much the folder and file name already say. On 1,018 hand-labeled files I compared content only, path only, both, and an embedding model fine-tuned on my own documents.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/folder-names-document-classification/";
+          
+        },
+      },{id: "post-how-far-can-we-trust-vibe-coding",
         
           title: "How Far Can We Trust Vibe Coding?",
         
@@ -322,6 +333,11 @@ ninja.data = [{
           description: "인공지능이 만든 큰 PR을 사람이 다 읽지 못하고 merge 하게 되는 요즘, 검토되지 않은 코드를 어떻게 믿을 수 있을지에 대한 생각과 다시 언급되기 시작한 Formal Verification 이야기를 적어 보았습니다.",
           section: "Ko",handler: () => {
               window.location.href = "/blog/ko/vibe-coding-trust/";
+            },},{id: "ko-문서-분류에서-폴더-정보는-얼마나-유효할까",
+          title: '문서 분류에서 폴더 정보는 얼마나 유효할까?',
+          description: "로컬 모델로 업무 문서를 분류하다가 궁금해졌습니다. 파일 내용만 볼 때, 폴더와 파일명만 볼 때, 둘 다 볼 때, 그리고 임베딩 모델을 제 문서로 미세조정했을 때 정확도가 어떻게 달라지는지 1,018건으로 비교해 보았습니다.",
+          section: "Ko",handler: () => {
+              window.location.href = "/blog/ko/folder-names-document-classification/";
             },},{id: "news-posted-a-new-update-on-linkedin",
           title: 'Posted a new update on LinkedIn.',
           description: "",
