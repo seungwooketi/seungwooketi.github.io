@@ -92,6 +92,8 @@ Weighted by how my archive is actually filed, the gain from fine-tuning is -0.4 
 
 ## After thinking about it for a bit
 
+Why did the path beat the text at first? My guess is that a general embedding model does not know my templates and vocabulary. While it cannot read the type off the text, a folder or file name that literally says "experiment" or "minutes" is the easier clue. Once the model is trained on my documents it reads the same information from the text, so the text alone passes the path alone and the path has less left to add. That is probably also why the two gains do not add up: both were reading the same information from two places.
+
 One detail was instructive. I went back to a fresh sample of 239 files and marked whether each one was in the right place. I marked 1 as misplaced and 236 as fine. All 20 files that the classifier saw as "folder points to another type" were, to my eyes, exactly where they belong.
 
 The files were not misfiled. The same type of document simply lives in folders of different character. An experiment design may sit in an experiment folder, in a technical documents folder, or in an ideas folder. I build folders around the work a document is needed for, and not around what type of document it is. A folder describes the context a document is used in, and it helps classification only as far as context and type overlap.
