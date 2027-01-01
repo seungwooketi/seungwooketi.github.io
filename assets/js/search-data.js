@@ -44,7 +44,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "post-how-much-does-the-folder-tell-you-about-a-document",
+        },{id: "post-where-spaces-and-people-overlap",
+        
+          title: "Where Spaces and People Overlap",
+        
+        description: "After seeing the Do Ho Suh exhibition at MMCA Seoul",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2027/do-ho-suh-mmca/";
+          
+        },
+      },{id: "post-how-much-does-the-folder-tell-you-about-a-document",
         
           title: "How Much Does the Folder Tell You About a Document?",
         
@@ -338,6 +349,11 @@ ninja.data = [{
           description: "로컬 모델로 업무 문서를 분류하다가 궁금해졌습니다. 파일 내용만 볼 때, 폴더와 파일명만 볼 때, 둘 다 볼 때, 그리고 임베딩 모델을 제 문서로 미세조정했을 때 정확도가 어떻게 달라지는지 1,018건으로 비교해 보았습니다.",
           section: "Ko",handler: () => {
               window.location.href = "/blog/ko/folder-names-document-classification/";
+            },},{id: "ko-공간과-사람의-중첩",
+          title: '공간과 사람의 중첩',
+          description: "국립현대미술관 서도호 전시를 보고",
+          section: "Ko",handler: () => {
+              window.location.href = "/blog/ko/do-ho-suh-mmca/";
             },},{id: "news-posted-a-new-update-on-linkedin",
           title: 'Posted a new update on LinkedIn.',
           description: "",
